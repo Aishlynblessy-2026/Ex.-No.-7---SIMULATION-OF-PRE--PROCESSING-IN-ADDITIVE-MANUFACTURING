@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+### DATE: 07-12-2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -43,10 +43,11 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
 ![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
-## Output:
+## Output:<img width="1237" height="710" alt="Screenshot 2026-12-07 214551" src="https://github.com/user-attachments/assets/4912a7fb-ed76-459b-8eb1-aebda4e1cbd3" />
 
-### Name:
-### Register Number:
+
+### Name: Aishlyn Blessy Joseph
+### Register Number: 26019627
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
